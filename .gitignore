@@ -1,0 +1,15 @@
+# Ignore the actual database data
+neo4j_data/
+
+# Ignore Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.ipynb_checkpoints/
+
+# Ignore local credentials
+.env
+.env.*
+!.env.example
